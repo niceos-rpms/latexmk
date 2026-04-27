@@ -1,0 +1,174 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.cantab.net/users/johncollins/latexmk/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "latexmk",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "latexmk"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.87-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1ca2d026fab70af8475ecbb122934a4e5f0b20e51d2e4521089c42b1f90a8be4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4fa7704827585a69ca046072b92cb4c0ad722344cb5df1accaa6ea829f70e819"
+        }
+      ],
+      "purl": "pkg:rpm/latexmk@4.87-1",
+      "type": "library",
+      "version": "4.87-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "be1770cac3b66c5d0c59e2e775bf80c3884d2af886987a7fbe80b692df7177a7"
+        }
+      ],
+      "name": "latexmk.zip",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "https://mirrors.ctan.org/support/latexmk.zip"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "latexmk.zip"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "992018192b14edcfecf066cd44e6b8bbdc2b961d823d7dfe80a8c3b896d6e2f3"
+        }
+      ],
+      "name": "latexmkrc",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "1"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "latexmkrc"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "latexmkrc"
+        }
+      ],
+      "type": "file"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "446eacac36ab46efb410749c01bff62e02de2a91b9838c1cefd2057d71a62501"
+        }
+      ],
+      "name": "latexmk-README.fedora",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "2"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "latexmk-README.fedora"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "latexmk-README.fedora"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://www.cantab.net/users/johncollins/latexmk/"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "GPL-2.0-or-later"
+          }
+        }
+      ],
+      "name": "latexmk",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "latexmk"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "4.87-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "1ca2d026fab70af8475ecbb122934a4e5f0b20e51d2e4521089c42b1f90a8be4"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "4fa7704827585a69ca046072b92cb4c0ad722344cb5df1accaa6ea829f70e819"
+        }
+      ],
+      "purl": "pkg:rpm/latexmk@4.87-1",
+      "type": "library",
+      "version": "4.87-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}

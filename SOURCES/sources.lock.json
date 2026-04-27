@@ -1,0 +1,66 @@
+{
+  "counts": {
+    "patches": 0,
+    "sources": 3,
+    "total": 3
+  },
+  "items": [
+    {
+      "dst_name": "latexmk.zip",
+      "gost12": "02f2acf16b7e476fe22accb5fbde281b642dd08aaac64db666a3cd0a1905c50f",
+      "index": 0,
+      "kind": "Source",
+      "pool_path": "latexmk.zip",
+      "remote_url": "https://mirrors.ctan.org/support/latexmk.zip",
+      "sha256": "be1770cac3b66c5d0c59e2e775bf80c3884d2af886987a7fbe80b692df7177a7",
+      "size": 578061,
+      "token": "https://mirrors.ctan.org/support/latexmk.zip",
+      "wanted": "latexmk.zip"
+    },
+    {
+      "dst_name": "latexmkrc",
+      "gost12": "262cc886065be296cd9bbbfb9df17cf75f304ac456e19a3ee533fe620683a711",
+      "index": 1,
+      "kind": "Source",
+      "pool_path": "latexmkrc",
+      "remote_url": null,
+      "sha256": "992018192b14edcfecf066cd44e6b8bbdc2b961d823d7dfe80a8c3b896d6e2f3",
+      "size": 16404,
+      "token": "latexmkrc",
+      "wanted": "latexmkrc"
+    },
+    {
+      "dst_name": "latexmk-README.fedora",
+      "gost12": "55788404107fd470282c1de2aa36f5b93188d2e5a5a6598a28d7970796d07b9d",
+      "index": 2,
+      "kind": "Source",
+      "pool_path": "latexmk-README.fedora",
+      "remote_url": null,
+      "sha256": "446eacac36ab46efb410749c01bff62e02de2a91b9838c1cefd2057d71a62501",
+      "size": 2868,
+      "token": "latexmk-README.fedora",
+      "wanted": "latexmk-README.fedora"
+    }
+  ],
+  "lock_format": 2,
+  "package": {
+    "dir": "latexmk",
+    "dir_policy": "spec-basename",
+    "epoch": null,
+    "evr": "4.87-1",
+    "name": "latexmk",
+    "release": "1",
+    "version": "4.87"
+  },
+  "rpmspec_context": {
+    "defines": [],
+    "with": [],
+    "without": []
+  },
+  "spec": {
+    "file": "latexmk.spec",
+    "gost12": "6db17ce40903bc035baea8c3aeed387bff3e9a1b3540f897a071f7e7d1c01aca",
+    "preprocessed_sha256": "f671b25c421d7c9290b6e2e3a6588d7fce85a9c314397178b0bf7a0aecd337e2",
+    "sha256": "1ca2d026fab70af8475ecbb122934a4e5f0b20e51d2e4521089c42b1f90a8be4"
+  }
+}
